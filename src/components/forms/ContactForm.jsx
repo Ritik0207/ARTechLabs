@@ -65,7 +65,7 @@ export function ContactForm() {
             Your details are used only to respond to this enquiry.
           </p>
           <SubmitButton isSubmitting={isSubmitting} submittingLabel="Sending…">
-            Send Enquiry
+            Send  
           </SubmitButton>
         </div>
       </div>
